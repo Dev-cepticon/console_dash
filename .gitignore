@@ -1,0 +1,8 @@
+# Editor and OS clutter
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Dependencies and build output (for the hub later)
+node_modules/
+dist/
